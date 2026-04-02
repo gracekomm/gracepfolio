@@ -70,9 +70,9 @@ This portfolio can be deployed to:
 
 ## 📧 Contact
 
-- **Email**: marthagk972@gmail.com
-- **LinkedIn**: [martha-grace-kommuguri](https://www.linkedin.com/in/martha-grace-kommuguri)
-- **GitHub**: [marthagracek](https://github.com/marthagracek)
+- **Email**: gracek0913@gmail.com
+- **LinkedIn**: [grace-kommuguri](https://www.linkedin.com/in/grace-kommuguri/)
+- **GitHub**: [gracekomm](https://github.com/gracekomm)
 
 ## 📄 License
 
